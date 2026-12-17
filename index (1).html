@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio de Lafleur Abel</title>
+<meta name="claude:search" content="Portfolio d’un élève en cybersécurité : présentation, compétences, progression dans un cours NetAcad et conseils interactifs de protection en ligne.">
+<style>
+:root{color-scheme:light;--bg:#eef3f6;--ink:#102a3a;--acc:#0b6e69;--card:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1d27;--ink:#e3eef3;--acc:#5fd0c5;--card:#182b38}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1d27;--ink:#e3eef3;--acc:#5fd0c5;--card:#182b38}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:24px}
+h1{font-size:2.2rem;line-height:1.15;margin:16px 0}
+h2{color:var(--acc);margin-top:32px}
+details{background:var(--card);padding:12px 16px;margin:8px 0;border-left:4px solid var(--acc)}
+summary{cursor:pointer;font-weight:600}
+progress{width:100%;accent-color:var(--acc)}
+</style></head><body><main>
+<h1>Lafleur Abel</h1>
+<p>Élève en S4 au Collège Catts Pressoir. La cybersécurité m’intéresse beaucoup, et c’est une connaissance très utile à notre époque.</p>
+<h2>Mes compétences</h2>
+<ul><li>Me protéger en ligne</li><li>Aider les autres à se protéger</li></ul>
+<h2>Mon parcours NetAcad</h2>
+<p>Cours : Introduction à la cybersécurité. Modules 1 et 2 terminés, module 3 presque terminé.</p>
+<progress max="3" value="2.8" aria-label="Progression sur les trois premiers modules"></progress>
+<h2>Ce que je peux vous conseiller</h2>
+<details><summary>Protéger ses comptes</summary><p>Utiliser un mot de passe long et différent pour chaque compte, et activer la double authentification.</p></details>
+<details><summary>Éviter le hameçonnage</summary><p>Vérifier l’expéditeur et l’adresse d’un lien avant de cliquer. Ne jamais partager un code de vérification.</p></details>
+<details><summary>Garder ses appareils sûrs</summary><p>Faire les mises à jour et sauvegarder ses fichiers importants.</p></details>
+<h2>Mon projet</h2>
+<p>Ce portfolio, qui présente mon parcours avec HTML et CSS et un peu de JavaScript.</p>
+<button id="b" type="button">Tout afficher</button>
+</main>
+<script>
+const b=document.getElementById('b'),d=[...document.querySelectorAll('details')];
+b.onclick=()=>{const o=d.some(x=>!x.open);d.forEach(x=>x.open=o);b.textContent=o?'Tout masquer':'Tout afficher'};
+</script></body></html>
